@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>AI Image Generator</h1>
+            <p>Turn your imagination into reality with AI</p>
+        </header>
+
+        <main>
+            <section class="generator">
+                <h2>Create Your Image</h2>
+
+                <textarea
+                    id="prompt"
+                    placeholder="Describe the image you want to generate..."
+                    maxlength="2048"
+                ></textarea>
+
+                <button id="generateBtn" onclick="generateImage()">
+                    Generate Image
+                </button>
+
+                <p id="status"></p>
+            </section>
+
+            <section class="preview">
+                <h2>Generated Image</h2>
+
+                <div id="imageContainer">
+                    <p>Your generated image will appear here.</p>
+                </div>
+
+                <a id="downloadBtn" style="display: none;" download="ai-generated-image.png">
+                    Download Image
+                </a>
+            </section>
+        </main>
+
+        <footer>
+            <p>AI Image Generator | Powered by Cloudflare AI</p>
+        </footer>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
